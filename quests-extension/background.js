@@ -17,7 +17,7 @@ chrome.webRequest.onCompleted.addListener(
       });
     } else if (
       details.url.includes(
-        "/0/conf/content/img/BaseDataView-ProcessButtonImage.svg"
+        "/0/conf/content/img/BaseSectionV2-AnalyticsDataViewIcon.svg"
       )
     ) {
       chrome.tabs.query({ url: "https://work.creatio.com/*" }, (tabs) => {

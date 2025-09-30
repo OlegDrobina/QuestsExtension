@@ -92,8 +92,4 @@ function show(action, delay = 1000 + (delays[action] || 0)) {
       banner.remove();
     }, animations.duration + delay);
   }, animations.span + delay);
-
-  audio.remove();
 }
-
-window.addEventListener("beforeunload", stopAudio);
